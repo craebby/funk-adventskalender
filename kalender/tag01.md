@@ -6,6 +6,12 @@ Heute leuchtet etwas, ganz ohne Programm. Der Uno ist erst mal nur eine Steckdos
 
 ## Aufbau
 
+> **Der Uno im Bild ist vereinfacht:** Die Zeichnung zeigt seine Anschlüsse untereinander in einer Spalte, damit
+> die Kabel übersichtlich bleiben. Auf dem echten Board liegen **5V** und **GND** auf der einen Seite in der Leiste
+> **POWER**, **A0** bis **A5** daneben in der Leiste **ANALOG IN**, die Pins **2 bis 13** auf der gegenüberliegenden
+> Seite in der Leiste **DIGITAL**. Es zählt nur die Beschriftung neben den Buchsen. GND gibt es mehrfach, jede
+> davon ist richtig.
+
 1. Steckbrücke vom Uno-Anschluss **5V** ganz oben (Reihe 1) in die linke rote **+**-Schiene, eine zweite von
    **GND** ganz oben in die linke blaue **−**-Schiene.
 2. Die Schienen ganz unten auf die rechte Seite verlängern: linke + mit rechter + (Reihe 30), linke − mit
