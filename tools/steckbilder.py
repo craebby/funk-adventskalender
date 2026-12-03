@@ -107,7 +107,10 @@ def led(anode, kathode, farbe):
     return (f'<line x1="{x1}" y1="{y1}" x2="{bx - 3}" y2="{by + 5}" stroke="#777" stroke-width="2"/>'
             f'<line x1="{x2}" y1="{y2}" x2="{bx + 3}" y2="{by + 5}" stroke="#777" stroke-width="2"/>'
             f'<circle cx="{bx}" cy="{by}" r="7" fill="{farbe}" stroke="#333"/>'
-            f'<text x="{bx + 10}" y="{by - 6}" font-size="8" fill="#555">lang</text>')
+            # Beschriftung auf die Seite des langen Beins (Anode), nicht zur Kathode
+            + (f'<text x="{bx - 10}" y="{by - 6}" font-size="8" fill="#555" text-anchor="end">lang</text>'
+               if x1 < x2 else
+               f'<text x="{bx + 10}" y="{by - 6}" font-size="8" fill="#555">lang</text>'))
 
 
 def taster(r1, r2):
