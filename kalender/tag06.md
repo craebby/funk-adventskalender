@@ -7,6 +7,9 @@
 Fotowiderstand mit den Beinen in **c17** und **c18**. a17 → linke +, a18 → **A1**. Den 10-kΩ-Widerstand von
 **b18** in die linke −.
 
+> **Tipp:** Hohe Töne sind schwer zu hören? An Tag 5 steht, wie du statt des Summers einen Magnetkopfhörer
+> anschließt.
+
 ## Programm
 
 [`tag06_lichttheremin.ino`](../sketches/tag06_lichttheremin/tag06_lichttheremin.ino)
