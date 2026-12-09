@@ -31,7 +31,7 @@ wieder den passiven einstecken, den brauchst du noch oft.
 Grußkarten oder Weckern) funktioniert genauso: roter Draht an f25 bzw. Pin 9, schwarzer an Minus. Sie ist etwas
 leiser. Im Notfall tut es auch der aktive Summer, dann klingt die Musik eben schräg.
 
-**Hohe Töne hörst du schlecht?** Ein Tipp aus der Leserschaft (von uns selbst nicht getestet): Statt des Summers
+**Hohe Töne hörst du schlecht?** Ein Tipp aus der Leserschaft (von mir selbst nicht getestet): Statt des Summers
 einen alten **Magnetkopfhörer mit 2000 oder 4000 Ω** anschließen, ein Draht an f25 bzw. Pin 9, der andere an
 Minus. Der Arduino wird dabei nur mit wenigen Milliampere belastet, der Klang ist weicher, und die Familie wird
 geschont. Moderne Handy-Kopfhörer haben dagegen nur 16 bis 32 Ω. Die bitte nur mit einem Widerstand von
